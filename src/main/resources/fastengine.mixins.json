@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.fastengine.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "fastengine.refmap.json",
+  "plugin": "dev.fastengine.probe.ProbeMixinPlugin",
+  "client": [
+    "MainMixin",
+    "MinecraftMixin",
+    "ResourceReloadMixin",
+    "ReloadListenersMixin",
+    "ClientModLoaderMixin",
+    "SpriteLoaderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

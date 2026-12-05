@@ -1,0 +1,20 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.fastengine.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "fastengine.refmap.json",
+  "plugin": "dev.fastengine.probe.ProbeMixinPlugin",
+  "client": [
+    "GeneratedResourcePackMixin",
+    "PunchyTuningConfigMixin",
+    "ResourcePackGeoRegistryMixin",
+    "PaintedTextureGeneratorMixin",
+    "PaintedTextureMixin",
+    "ModernFixCacheMixin",
+    "ModernFixModelLocationCacheMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
